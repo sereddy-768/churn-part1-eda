@@ -1,0 +1,77 @@
+[
+  {
+    "dataset": "customers",
+    "rows": 3000,
+    "cols": 7,
+    "null_columns": {},
+    "total_null_pct": 0.0,
+    "duplicate_rows": 0,
+    "duplicate_customer_id": 0,
+    "negative_values": {},
+    "acquisition_date_min": "2022-01-01 00:00:00",
+    "acquisition_date_max": "2024-03-31 00:00:00"
+  },
+  {
+    "dataset": "orders",
+    "rows": 11088,
+    "cols": 8,
+    "null_columns": {},
+    "total_null_pct": 0.0,
+    "duplicate_rows": 0,
+    "duplicate_order_id": 0,
+    "negative_values": {},
+    "order_date_min": "2022-01-07 00:00:00",
+    "order_date_max": "2024-06-29 00:00:00"
+  },
+  {
+    "dataset": "support_tickets",
+    "rows": 2188,
+    "cols": 7,
+    "null_columns": {},
+    "total_null_pct": 0.0,
+    "duplicate_rows": 0,
+    "duplicate_ticket_id": 0,
+    "negative_values": {},
+    "ticket_date_min": "2022-01-23 00:00:00",
+    "ticket_date_max": "2024-06-29 00:00:00"
+  },
+  {
+    "dataset": "web_activity",
+    "rows": 26797,
+    "cols": 6,
+    "null_columns": {},
+    "total_null_pct": 0.0,
+    "duplicate_rows": 0,
+    "negative_values": {},
+    "session_date_min": "2022-01-13 00:00:00",
+    "session_date_max": "2024-06-29 00:00:00"
+  },
+  {
+    "dataset": "campaigns",
+    "rows": 4475,
+    "cols": 7,
+    "null_columns": {},
+    "total_null_pct": 0.0,
+    "duplicate_rows": 0,
+    "negative_values": {},
+    "campaign_date_min": "2022-01-17 00:00:00",
+    "campaign_date_max": "2024-06-29 00:00:00"
+  },
+  {
+    "dataset": "churn_labels",
+    "rows": 3000,
+    "cols": 5,
+    "null_columns": {
+      "last_order_date": 12.4,
+      "days_since_last_order": 12.4
+    },
+    "total_null_pct": 4.96,
+    "duplicate_rows": 0,
+    "duplicate_customer_id": 0,
+    "negative_values": {},
+    "last_order_date_min": "2022-02-02 00:00:00",
+    "last_order_date_max": "2024-06-29 00:00:00",
+    "snapshot_date_min": "2024-06-30 00:00:00",
+    "snapshot_date_max": "2024-06-30 00:00:00"
+  }
+]
